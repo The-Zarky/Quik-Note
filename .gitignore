@@ -1,0 +1,23 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.spec
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# PyInstaller & installer build outputs
+build/
+dist/
+installer_output/
+
+# IDE / OS clutter
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local notes created while testing
+*.txt
